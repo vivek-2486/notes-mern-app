@@ -16,7 +16,7 @@ function Dashboard() {
   const[editing,setEditing] = useState(null)
   const[searchQuery,setSearchQuery] = useState("");
 
-  const server = `${import.meta.env.VITE_API_URL}api.notes`;
+  const server = `${import.meta.env.VITE_API_URL}api/notes`;
 
   useEffect(() =>{
     try {
