@@ -7,7 +7,7 @@ function Signup() {
     const[name,setName] = useState('');
     const [email, setEmail] = useState('')
     const[password,setPassword] = useState('');
-    const server = 'http://localhost:3000/api/user';
+    const server = 'https://notes-mern-app-tr7w.onrender.com/api/user';
 
     const handleSubmit = async(e) => {
         e.preventDefault()
