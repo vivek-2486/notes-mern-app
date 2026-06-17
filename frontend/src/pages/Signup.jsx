@@ -7,7 +7,7 @@ function Signup() {
     const[name,setName] = useState('');
     const [email, setEmail] = useState('')
     const[password,setPassword] = useState('');
-
+    const server = 'http://localhost:3000/api/user';
 
     const handleSubmit = async(e) => {
         e.preventDefault()
@@ -17,7 +17,7 @@ function Signup() {
           email,
           password
         }
-        const response = await axios.post('http://localhost:3000/api/user', requ);
+        const response = await axios.post(server, requ);
         localStorage.setItem('token',response.data.token)
         localStorage.setItem('username',response.data.user.name)
         localStorage.setItem('email',response.data.user.email)
