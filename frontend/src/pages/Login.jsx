@@ -6,7 +6,7 @@ function Login() {
     const navigate = useNavigate()
     const [email, setEmail] = useState('')
     const[password,setPassword] = useState('');
-    const server = 'http://localhost:3000/api/user/login';
+    const server = 'https://notes-mern-app-tr7w.onrender.com/api/user/login';
 
     const handleSubmit = async(e) => {
         e.preventDefault()
