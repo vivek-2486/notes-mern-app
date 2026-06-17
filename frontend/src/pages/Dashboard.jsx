@@ -16,7 +16,7 @@ function Dashboard() {
   const[editing,setEditing] = useState(null)
   const[searchQuery,setSearchQuery] = useState("");
 
-  const server = 'http://localhost:3000/api/notes';
+  const server = 'https://notes-mern-app-tr7w.onrender.com/';
 
   useEffect(() =>{
     try {
