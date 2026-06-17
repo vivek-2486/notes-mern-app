@@ -7,7 +7,7 @@ function Signup() {
     const[name,setName] = useState('');
     const [email, setEmail] = useState('')
     const[password,setPassword] = useState('');
-    const server = 'https://notes-mern-app-tr7w.onrender.com/api/user';
+    const server = `${import.meta.env.VITE_API_URL}api/user`;
 
     const handleSubmit = async(e) => {
         e.preventDefault()
