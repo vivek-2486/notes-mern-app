@@ -1,9 +1,10 @@
 import mongoose from "mongoose";
+import config from "./config.js";
 
 async function connectDb(){
     try {
-        mongoose.connect('mongodb://localhost:27017/Notes');
-        console.log("moongoose connectes suuccessfully");
+        mongoose.connect(config.MONGO_URI);
+        console.log("moongoose connectes suuccessfully ",config.MONGO_URI);
     } catch (error) {
         console.error(err)
     }

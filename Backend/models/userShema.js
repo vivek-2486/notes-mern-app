@@ -17,5 +17,5 @@ const userSchema = new moongoose.Schema({
     }
 })
 
-const userModal = moongoose.model("userModal",userSchema);
+const userModal = moongoose.model("user",userSchema);
 export default userModal;
