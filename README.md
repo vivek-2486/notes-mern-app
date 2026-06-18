@@ -169,7 +169,7 @@ npm run dev
 ![Dashboard](./Images/Dashboard.png)
 
 ### Create Note
-![Create Note](./Images/Add-Note.png)
+![Create Note](./Images/Add_Note.png)
 
 ---
 
