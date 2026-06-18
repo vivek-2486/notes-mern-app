@@ -169,7 +169,7 @@ npm run dev
 ![Dashboard](./Images/Dashboard.png)
 
 ### Create Note
-![Create Note](./Images/Create-note.png)
+![Create Note](./Images/Add-Note.png)
 
 ---
 
@@ -184,6 +184,8 @@ npm run dev
 - Profile Management
 
 ---
+## Deplyment
+- Deployed on Render.com
 
 ## 👨‍💻 Author
 
